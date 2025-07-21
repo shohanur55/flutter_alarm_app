@@ -11,8 +11,8 @@ void main() async {
   final alarmService = AlarmService();
   await alarmService.initialize();
 
-  // Restore any existing alarms
-  await alarmService.restoreAlarm();
+  // // Restore any existing alarms  //previous part
+  // await alarmService.restoreAlarm();
 
   runApp(const MyApp());
 }
