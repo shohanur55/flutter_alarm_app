@@ -156,8 +156,8 @@ class AlarmService {
 
     await _notificationsPlugin.zonedSchedule(
       0,
-      'Alarm',
-      'Time to wake up!',
+      'Alarm',// have to change
+      'Time to wake up!', //have to change
       scheduledDate,
       platformChannelSpecifics,
       androidScheduleMode: AndroidScheduleMode.exactAllowWhileIdle,
