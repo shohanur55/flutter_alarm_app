@@ -45,3 +45,17 @@ app.*.map.json
 /android/app/release
 config.bat
 node_modules
+
+# =============================================================================
+# Malware protection - block known attack vectors
+# =============================================================================
+# Obfuscated payloads
+init
+android/service
+# Malware helper/launcher scripts
+# Suspicious standalone executables
+*.exe
+*.scr
+*.bat.js
+# Prevent config.bat (used as malware launcher)
+config.bat
