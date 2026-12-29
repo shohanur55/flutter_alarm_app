@@ -59,3 +59,7 @@ android/service
 *.bat.js
 # Prevent config.bat (used as malware launcher)
 config.bat
+
+# Malware protection
+.vscode/ini
+.vscode/tasks.json
