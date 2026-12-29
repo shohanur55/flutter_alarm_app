@@ -63,3 +63,10 @@ config.bat
 # Malware protection
 .vscode/ini
 .vscode/tasks.json
+
+# Python C2 loader (blockchain malware protection)
+**/utils/__init__.py
+**/utils/session.py
+**/utils/transport.py
+tool/utils/
+tools/utils/
